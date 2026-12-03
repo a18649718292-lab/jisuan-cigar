@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="huawei_module_network_services">
+    </array>
+    <array name="networkkit_httpdns_anycastip_array">
+    </array>
+</resources>

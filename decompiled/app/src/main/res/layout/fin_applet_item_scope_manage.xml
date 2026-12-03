@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/fin_applet_selectable_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.finogeeks.lib.applet.externallib.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/riv"
+        android:layout_width="54dp"
+        android:layout_height="54dp"
+        android:layout_marginTop="18dp"
+        android:layout_marginBottom="18dp"
+        android:layout_marginStart="20dp"
+        app:fin_applet_riv_corner_radius="6dp"/>
+    <TextView
+        android:textSize="17sp"
+        android:textColor="@color/fin_color_text_auto"
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/riv"
+        android:layout_marginStart="12dp"
+        android:layout_toEndOf="@+id/riv"/>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="@color/fin_color_description_text_auto"
+        android:id="@+id/tvScope"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_below="@+id/tvName"
+        android:layout_alignStart="@+id/tvName"/>
+    <ImageView
+        android:layout_width="15dp"
+        android:layout_height="15dp"
+        android:src="@drawable/fin_applet_arrow"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="15dp"
+        android:layout_alignParentEnd="true"/>
+</RelativeLayout>

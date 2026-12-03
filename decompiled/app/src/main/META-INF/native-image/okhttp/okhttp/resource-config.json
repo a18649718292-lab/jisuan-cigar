@@ -1,0 +1,5 @@
+{
+  "resources": [
+    {"pattern": "com/finogeeks/lib/applet/externallib/okhttp3/internal/publicsuffix/publicsuffixes.gz"}
+  ]
+}

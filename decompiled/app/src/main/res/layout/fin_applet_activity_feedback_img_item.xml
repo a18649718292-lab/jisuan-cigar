@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingBottom="20dp"
+    android:layout_width="100dp"
+    android:layout_height="120dp">
+    <com.finogeeks.lib.applet.externallib.makeramen.roundedimageview.RoundedImageView
+        android:layout_gravity="center_vertical"
+        android:id="@+id/tv_img"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/fin_applet_fdbk_sdk_group_detail_addmember"
+        android:scaleType="centerCrop"
+        android:adjustViewBounds="true"
+        app:fin_applet_riv_corner_radius="10dp"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/ll_delete"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true">
+        <ImageView
+            android:layout_gravity="end"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:src="@drawable/fin_applet_fdbk_sdk_group_close"/>
+    </LinearLayout>
+</RelativeLayout>

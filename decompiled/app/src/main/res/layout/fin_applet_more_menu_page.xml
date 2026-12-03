@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="bottom|center_horizontal"
+    android:orientation="vertical"
+    android:id="@+id/rlContent"
+    android:background="@drawable/fin_applet_shape_more_menu"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="24dp">
+    <include layout="@layout/fin_applet_more_menu_header"/>
+    <View
+        android:id="@+id/divider"
+        android:background="@color/fin_color_divider2_auto"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"/>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <com.finogeeks.lib.applet.widget.WrapContentHeightViewPager
+            android:id="@+id/vpMenus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:overScrollMode="never"/>
+    </RelativeLayout>
+    <com.finogeeks.lib.applet.p009page.view.moremenu.PageMoreMenuIndicator
+        android:id="@+id/indicator"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        app:fin_page_more_menu_indicator_dot_radius="4dp"
+        app:fin_page_more_menu_indicator_dot_select_color="@color/color_4285f4"
+        app:fin_page_more_menu_indicator_dot_space="10dp"
+        app:fin_page_more_menu_indicator_dot_unselect_color="@color/fin_color_bbbfc4"/>
+    <View
+        android:id="@+id/dividerCancel"
+        android:background="@color/fin_color_divider2_auto"
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"/>
+    <TextView
+        android:textSize="17sp"
+        android:textColor="@color/fin_color_text_auto"
+        android:gravity="center"
+        android:id="@+id/tvCancel"
+        android:background="@drawable/fin_applet_selector_more_menu_cancel_button_bg"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/fin_applet_cancel"/>
+</LinearLayout>

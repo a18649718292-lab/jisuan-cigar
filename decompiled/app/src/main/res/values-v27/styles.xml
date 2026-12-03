@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="FinAppletLaunchTheme" parent="@style/FinAppletTheme">
+        <item name="android:windowDisablePreview">@bool/fin_launch_window_disable_preview</item>
+        <item name="android:windowLightStatusBar">@bool/fin_launch_window_light_status_bar</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">1</item>
+    </style>
+</resources>

@@ -1,0 +1,28 @@
+package com.tencent.mm.opensdk.diffdev.a;
+
+import com.huawei.hms.network.embedded.b6;
+
+/* JADX INFO: loaded from: classes2.dex */
+public enum g {
+    UUID_EXPIRED(402),
+    UUID_CANCELED(403),
+    UUID_SCANED(b6.e.c),
+    UUID_CONFIRM(405),
+    UUID_KEEP_CONNECT(408),
+    UUID_ERROR(500);
+
+    private int code;
+
+    g(int i) {
+        this.code = i;
+    }
+
+    public final int getCode() {
+        return this.code;
+    }
+
+    @Override // java.lang.Enum
+    public final String toString() {
+        return "UUIDStatusCode:" + this.code;
+    }
+}

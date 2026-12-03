@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="81"
+    android:versionName="1.4.18"
+    android:compileSdkVersion="36"
+    android:compileSdkVersionCodename="16"
+    package="com.wsjsq_rn_app"
+    platformBuildVersionCode="36"
+    platformBuildVersionName="16">
+    <uses-sdk
+        android:minSdkVersion="21"
+        android:targetSdkVersion="36"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <queries>
+        <package android:name="com.tencent.mm"/>
+        <package android:name="com.sunmi.scanner"/>
+        <package android:name="com.sunmi.sunmiqrcodescanner"/>
+        <package android:name="woyou.aidlservice.jiuiv5"/>
+        <package android:name="com.huawei.hff"/>
+        <package android:name="com.huawei.hms"/>
+        <package android:name="com.huawei.hwid"/>
+        <package android:name="com.huawei.hwid.tv"/>
+        <package android:name="com.huawei.works"/>
+    </queries>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+    <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-feature android:name="android.hardware.camera"/>
+    <uses-feature android:name="android.hardware.camera.autofocus"/>
+    <uses-feature
+        android:name="android.hardware.nfc"
+        android:required="false"/>
+    <permission
+        android:name="com.wsjsq_rn_app.permission.FIN_APPLET_RECEIVER"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.wsjsq_rn_app.permission.FIN_APPLET_RECEIVER"/>
+    <uses-feature
+        android:glEsVersion="0x20000"
+        android:required="false"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION"/>
+    <application
+        android:theme="@style/Theme.Wsjsq"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:name="com.wsjsq_rn_app.MopApplication"
+        android:allowBackup="true"
+        android:supportsRtl="true"
+        android:extractNativeLibs="true"
+        android:usesCleartextTraffic="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory">
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:label="@string/app_name"
+            android:name="com.wsjsq_rn_app.wxapi.WXPayEntryActivity"
+            android:exported="true"
+            android:taskAffinity="com.wsjsq_rn_app"
+            android:launchMode="singleTask"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:label="@string/app_name"
+            android:name="com.wsjsq_rn_app.wxapi.WXEntryActivity"
+            android:exported="true"
+            android:taskAffinity="com.wsjsq_rn_app"
+            android:launchMode="singleTask"/>
+        <activity
+            android:name="com.wsjsq_rn_app.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.wsjsq_rn_app.customapi.ScanCodeActivity"
+            android:exported="false"
+            android:screenOrientation="fullSensor"/>
+        <activity
+            android:name="com.wsjsq_rn_app.privacysupport.ProtocolActivity"
+            android:exported="true"/>
+        <meta-data
+            android:name="huawei_module_scankit_local"
+            android:value="21500301"/>
+        <meta-data
+            android:name="huawei_module_scankit_sdk_version"
+            android:value="scanplus:2.15.0.301"/>
+        <meta-data
+            android:name="com.huawei.hms.client.service.name:scanplus"
+            android:value="scanplus:2.15.0.301"/>
+        <meta-data
+            android:name="com.huawei.hms.min_api_level:scanplus:huawei_module_scankit"
+            android:value="1"/>
+        <meta-data
+            android:name="com.huawei.hms.min_api_level:scanplus:hmscore"
+            android:value="1"/>
+        <activity
+            android:name="com.huawei.hms.hmsscankit.ScanKitActivity"
+            android:launchMode="singleTask"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|navigation"/>
+        <service android:name="com.finogeeks.lib.applet.remote.ExtensionApiService"/>
+        <service android:name="com.finogeeks.lib.applet.remote.ExtensionWebApiService"/>
+        <service
+            android:name="com.finogeeks.lib.applet.ipc.FinAppAIDLService"
+            android:permission="com.wsjsq_rn_app.permission.APP_AIDL_SERVER"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.wsjsq_rn_app.action.APP_AIDL_SERVER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.finogeeks.lib.applet.modules.service.ForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync"/>
+        <service
+            android:name="com.finogeeks.lib.applet.modules.service.BackgroundPlaybackService"
+            android:exported="false"
+            android:stopWithTask="true"
+            android:foregroundServiceType="mediaPlayback"/>
+        <service
+            android:name="com.finogeeks.lib.applet.api.media.backgroundaudio.BackgroundAudioService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback"/>
+        <service
+            android:name="com.finogeeks.lib.applet.sdk.location.FinAppLocationForegroundService"
+            android:exported="false"
+            android:stopWithTask="true"
+            android:foregroundServiceType="location"/>
+        <service
+            android:name="com.finogeeks.lib.applet.sdk.location.FinAppLocationForegroundService.FinApp0"
+            android:exported="false"
+            android:process=":FinApp0"
+            android:stopWithTask="true"
+            android:foregroundServiceType="location"/>
+        <service
+            android:name="com.finogeeks.lib.applet.sdk.location.FinAppLocationForegroundService.FinApp1"
+            android:exported="false"
+            android:process=":FinApp1"
+            android:stopWithTask="true"
+            android:foregroundServiceType="location"/>
+        <service
+            android:name="com.finogeeks.lib.applet.sdk.location.FinAppLocationForegroundService.FinApp2"
+            android:exported="false"
+            android:process=":FinApp2"
+            android:stopWithTask="true"
+            android:foregroundServiceType="location"/>
+        <service
+            android:name="com.finogeeks.lib.applet.sdk.location.FinAppLocationForegroundService.FinApp3"
+            android:exported="false"
+            android:process=":FinApp3"
+            android:stopWithTask="true"
+            android:foregroundServiceType="location"/>
+        <service
+            android:name="com.finogeeks.lib.applet.sdk.location.FinAppLocationForegroundService.FinApp4"
+            android:exported="false"
+            android:process=":FinApp4"
+            android:stopWithTask="true"
+            android:foregroundServiceType="location"/>
+        <activity
+            android:theme="@style/FinAppletLaunchTheme"
+            android:name="com.finogeeks.lib.applet.main.FinAppHomeActivity.MainHome0"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustNothing"/>
+        <activity
+            android:theme="@style/FinAppletLaunchTheme"
+            android:name="com.finogeeks.lib.applet.main.FinAppHomeActivity.MainHome1"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustNothing"/>
+        <activity
+            android:theme="@style/FinAppletLaunchTheme"
+            android:name="com.finogeeks.lib.applet.main.FinAppHomeActivity.MainHome2"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustNothing"/>
+        <activity
+            android:theme="@style/FinAppletLaunchTheme"
+            android:name="com.finogeeks.lib.applet.main.FinAppHomeActivity.MainHome3"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustNothing"/>
+        <activity
+            android:theme="@style/FinAppletLaunchTheme"
+            android:name="com.finogeeks.lib.applet.main.FinAppHomeActivity.MainHome4"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustNothing"/>
+        <service
+            android:name="com.finogeeks.lib.applet.main.PreLaunchService.PreLaunchService0"
+            android:process=":FinApp0"/>
+        <service
+            android:name="com.finogeeks.lib.applet.main.PreLaunchService.PreLaunchService1"
+            android:process=":FinApp1"/>
+        <service
+            android:name="com.finogeeks.lib.applet.main.PreLaunchService.PreLaunchService2"
+            android:process=":FinApp2"/>
+        <service
+            android:name="com.finogeeks.lib.applet.main.PreLaunchService.PreLaunchService3"
+            android:process=":FinApp3"/>
+        <service
+            android:name="com.finogeeks.lib.applet.main.PreLaunchService.PreLaunchService4"
+            android:process=":FinApp4"/>
+        <activity
+            android:theme="@style/FinAppletLaunchTheme"
+            android:name="com.finogeeks.lib.applet.main.FinAppHomeActivity.AppHome0"
+            android:process=":FinApp0"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustNothing"/>
+        <activity
+            android:theme="@style/FinAppletLaunchTheme"
+            android:name="com.finogeeks.lib.applet.main.FinAppHomeActivity.AppHome1"
+            android:process=":FinApp1"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustNothing"/>
+        <activity
+            android:theme="@style/FinAppletLaunchTheme"
+            android:name="com.finogeeks.lib.applet.main.FinAppHomeActivity.AppHome2"
+            android:process=":FinApp2"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustNothing"/>
+        <activity
+            android:theme="@style/FinAppletLaunchTheme"
+            android:name="com.finogeeks.lib.applet.main.FinAppHomeActivity.AppHome3"
+            android:process=":FinApp3"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustNothing"/>
+        <activity
+            android:theme="@style/FinAppletLaunchTheme"
+            android:name="com.finogeeks.lib.applet.main.FinAppHomeActivity.AppHome4"
+            android:process=":FinApp4"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustNothing"/>
+        <activity
+            android:theme="@style/FinAppletLaunchTheme"
+            android:name="com.finogeeks.lib.applet.modules.barcode.CaptureActivity"
+            android:multiprocess="true"
+            android:stateNotNeeded="true"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/FinAppletTheme.MediaViewerActivity"
+            android:name="com.finogeeks.lib.applet.modules.mediaviewer.MediaViewerActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme.MediaViewerActivity"
+            android:name="com.finogeeks.lib.applet.modules.mediaviewer.ImageEditeActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.documentviewer.DocumentViewerActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.about.AboutAppletActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.feedback.FeedBackAppletActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.feedback.FeedBackTypeListActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.feedback.FeedBackSubmitActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.feedback.FeedBackSubmitSuccessActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.feedback.FeedBackCombineHintActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTranslucentTheme"
+            android:name="com.finogeeks.lib.applet.modules.urlrouter.UrlRouterActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden">
+            <intent-filter android:label="@string/app_name">
+                <data android:scheme="@string/fin_applet_router_url_scheme"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.webview.WebViewActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.store.FinAppletTypeInfoActivity"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.applet_scope.ui.AppletScopeSettingActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.applet_scope.ui.AppletScopeLocationSettingActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.applet_scope.ui.AppletNoticeManageActivity"
+            android:multiprocess="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/FinAppletTheme"
+            android:name="com.finogeeks.lib.applet.modules.applet_scope.ui.AppletScopeManageActivity"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden"/>
+        <activity
+            android:theme="@style/EasyPhotosTheme"
+            android:name="com.finogeeks.lib.applet.externallib.easyphotos.easyphotos.ui.EasyCameraActivity"
+            android:multiprocess="true"
+            android:screenOrientation="portrait"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden">
+            <meta-data
+                android:name="android.max_aspect"
+                android:value="2.4"/>
+            <meta-data
+                android:name="android.notch_support"
+                android:value="true"/>
+            <meta-data
+                android:name="notch.config"
+                android:value="portrait|landscape"/>
+        </activity>
+        <provider
+            android:name="com.finogeeks.lib.applet.modules.provider.FinAppletFileProvider"
+            android:exported="false"
+            android:authorities="com.wsjsq_rn_app.finapplet.provider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/fin_applet_provider_paths"/>
+        </provider>
+        <provider
+            android:name="com.finogeeks.lib.applet.modules.provider.FinCustomFileProvider"
+            android:exported="false"
+            android:authorities="com.wsjsq_rn_app.applet.provider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/fin_applet_custom_provider_paths"/>
+        </provider>
+        <receiver
+            android:name="com.finogeeks.lib.applet.modules.service.BackgroundPlaybackReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <service
+            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+            android:exported="true"
+            android:visibleToInstantApps="true"/>
+        <service android:name="com.finogeeks.mop.bluetooth.BeaconService"/>
+        <service
+            android:label="beacon"
+            android:name="com.finogeeks.mop.externallib.altbeacon.beacon.service.BeaconService"
+            android:enabled="true"
+            android:exported="false"
+            android:isolatedProcess="false"/>
+        <service
+            android:name="com.finogeeks.mop.externallib.altbeacon.beacon.BeaconIntentProcessor"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.finogeeks.mop.externallib.altbeacon.beacon.service.ScanJob"
+            android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data
+                android:name="immediateScanJobId"
+                android:value="208352939"/>
+            <meta-data
+                android:name="periodicScanJobId"
+                android:value="208352940"/>
+        </service>
+        <service
+            android:name="com.finogeeks.mop.externallib.altbeacon.bluetooth.BluetoothTestJob"
+            android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data
+                android:name="jobId"
+                android:value="1799803768"/>
+        </service>
+        <service
+            android:name="com.finogeeks.mop.plugins.externallibs.recorderlib.recorder.RecordService"
+            android:exported="false"/>
+        <provider
+            android:name="com.huawei.hms.mlsdk.common.provider.MLInitializerProvider"
+            android:exported="false"
+            android:authorities="com.wsjsq_rn_app.MLInitializerProvider"/>
+        <meta-data
+            android:name="networkservice_netdiag"
+            android:value="com.huawei.hms.network.netdiag.NetDiagnosisService"/>
+        <meta-data
+            android:name="com.huawei.hms.min_api_level:null:huawei_module_quic_pro"
+            android:value="-1"/>
+        <meta-data
+            android:name="com.huawei.hms.min_api_level:null:huawei_module_quic"
+            android:value="-1"/>
+        <meta-data
+            android:name="networkservice_config"
+            android:value="com.huawei.hms.network.conf.api.ConfigService"/>
+        <meta-data
+            android:name="networkservice_dns"
+            android:value="com.huawei.hms.network.dns.DNSService"/>
+        <meta-data
+            android:name="com.huawei.hms.client.service.name:network-api"
+            android:value="network-api:8.0.1.316"/>
+        <meta-data
+            android:name="com.huawei.hms.client.service.name:dynamic-api"
+            android:value="dynamic-api:1.0.25.300"/>
+        <meta-data
+            android:name="com.huawei.hms.min_api_level:dynamic-api:huawei_module_dynamicloader"
+            android:value="11"/>
+        <provider
+            android:name="com.huawei.agconnect.core.provider.AGConnectInitializeProvider"
+            android:exported="false"
+            android:authorities="com.wsjsq_rn_app.AGCInitializeProvider"/>
+        <service
+            android:name="com.huawei.agconnect.core.ServiceDiscovery"
+            android:exported="false"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"/>
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version"/>
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.wsjsq_rn_app.androidx-startup">
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup"/>
+        </provider>
+        <meta-data
+            android:name="networkservice_ai"
+            android:value="com.huawei.hms.network.ai.AIPolicyService"/>
+    </application>
+</manifest>

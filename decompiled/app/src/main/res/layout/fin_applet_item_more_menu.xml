@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/flRoot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:layout_gravity="center_horizontal"
+        android:layout_width="48dp"
+        android:layout_height="wrap_content">
+        <RelativeLayout
+            android:id="@+id/rlIcon"
+            android:background="@drawable/fin_applet_selector_more_menu_item_icon_bg"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_centerHorizontal="true">
+            <ImageView
+                android:id="@+id/ivIcon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_centerInParent="true"/>
+        </RelativeLayout>
+        <TextView
+            android:textSize="12sp"
+            android:textColor="@color/fin_color_more_menu_item_text_auto"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:maxLines="2"
+            android:layout_below="@+id/rlIcon"
+            android:layout_centerHorizontal="true"/>
+    </RelativeLayout>
+</FrameLayout>

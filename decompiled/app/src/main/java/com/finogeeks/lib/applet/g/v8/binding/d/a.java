@@ -1,0 +1,14 @@
+package com.finogeeks.lib.applet.g.v8.binding.d;
+
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+
+/* JADX INFO: compiled from: V8Field.java */
+/* JADX INFO: loaded from: classes.dex */
+@Target({ElementType.FIELD})
+@Retention(RetentionPolicy.RUNTIME)
+public @interface a {
+    boolean binding() default false;
+}
